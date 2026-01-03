@@ -1104,7 +1104,6 @@
         (ok true)
     )
 )
-
 ;; Update code quality metrics
 (define-public (update-code-quality
     (project-id uint)
