@@ -934,7 +934,6 @@
         (ok true)
     )
 )
-
 ;; Star/favorite project
 (define-public (toggle-star (project-id uint))
     (let
