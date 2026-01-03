@@ -1167,7 +1167,6 @@
         (ok true)
     )
 )
-
 ;; Issue commercial license
 (define-public (issue-commercial-license
     (project-id uint)
