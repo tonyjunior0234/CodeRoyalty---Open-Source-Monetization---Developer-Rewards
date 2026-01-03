@@ -441,7 +441,6 @@
         (ok new-project-id)
     )
 )
-
 ;; Add contributor to project
 (define-public (add-contributor
     (project-id uint)
