@@ -122,7 +122,6 @@
         completed-timestamp: (optional uint)
     }
 )
-
 ;; Sponsorships
 (define-map sponsorships
     { sponsorship-id: uint }
