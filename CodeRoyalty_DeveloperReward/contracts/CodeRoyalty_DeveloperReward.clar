@@ -162,7 +162,6 @@
         is-verified: bool
     }
 )
-
 ;; Sponsor Profiles
 (define-map sponsor-profiles
     { sponsor: principal }
