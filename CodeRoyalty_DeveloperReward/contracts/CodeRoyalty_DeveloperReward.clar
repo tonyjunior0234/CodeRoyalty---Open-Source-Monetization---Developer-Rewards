@@ -562,7 +562,6 @@
         (ok true)
     )
 )
-
 ;; Complete bounty and receive reward
 (define-public (complete-bounty (bounty-id uint))
     (let
