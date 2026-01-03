@@ -1055,7 +1055,6 @@
         (ok true)
     )
 )
-
 ;; Update sponsor profile
 (define-public (update-sponsor-profile
     (name (string-ascii 100))
